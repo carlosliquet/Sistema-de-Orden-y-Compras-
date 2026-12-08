@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Solutions.MainPage"
+             BackgroundColor="White">
+
+    <Grid Padding="20"
+          RowDefinitions="Auto,*,Auto">
+
+        <!-- First Frame -->
+        <Frame
+            Grid.Row="0"
+            BackgroundColor="White"
+            CornerRadius="16"
+            Padding="20"
+            HasShadow="True"
+            VerticalOptions="Start"
+            HorizontalOptions="Center">
+
+            <HorizontalStackLayout>
+
+                <Image 
+                    Source="box_icon.jpg"
+                    HeightRequest="60"
+                    WidthRequest="40"
+                    Aspect="AspectFit" />
+
+                <Label
+                Padding="10"    
+                Text="CLIQUET"
+                FontSize="24"
+                FontAttributes="Bold"
+                TextColor="#1E293B"/>
+
+            </HorizontalStackLayout>
+
+        </Frame>
+
+        <!-- Second Frame -->
+
+        <Frame
+            Grid.Row="1"
+            BackgroundColor="White"
+            CornerRadius="16"
+            Padding="20"
+            HasShadow="True"
+            VerticalOptions="Center"
+            HorizontalOptions="Fill"
+            BorderColor="Grey">
+
+            <VerticalStackLayout
+                HorizontalOptions="Fill"
+                Spacing="10">
+
+                <!-- Name -->
+
+
+                <Grid
+                    ColumnDefinitions="40,*"
+                    ColumnSpacing="10"
+                    HorizontalOptions="Fill">
+
+                    <Image
+                        Grid.Column="0"
+                        Source="username_icon.jpg"
+                        HeightRequest="40"
+                        WidthRequest="40"
+                        Aspect="AspectFit" />
+
+                    <Entry
+                        Grid.Column="1"
+                        x:Name="Entry_name"
+                        Placeholder="Enter your name!"
+                        PlaceholderColor="White"                        
+                        TextColor="Black"
+                        BackgroundColor="LightGray"
+                        IsPassword="True"
+                        VerticalOptions="Center"
+                        HorizontalOptions="Fill" /> 
+
+                </Grid>
+
+                <!-- Username -->
+                <Grid
+                    ColumnDefinitions="40,*"
+                    ColumnSpacing="10"
+                    HorizontalOptions="Fill">
+
+                    <Image
+                        Grid.Column="0"
+                        Source="click_icon.png"
+                        HeightRequest="40"
+                        WidthRequest="40"
+                        Aspect="AspectFit" />
+
+                    <Entry
+                        Grid.Column="1"
+                        x:Name="Entry_username"
+                        Placeholder="Create your username!"
+                        PlaceholderColor="White"
+                        TextColor="Black"
+                        BackgroundColor="LightGray"
+                        VerticalOptions="Center"
+                        HorizontalOptions="Fill" />
+
+                </Grid>
+
+                <!-- Password -->
+                <Grid
+                    ColumnDefinitions="40,*"
+                    ColumnSpacing="10"
+                    HorizontalOptions="Fill">
+
+                    <Image
+                        Grid.Column="0"
+                        Source="password_icon.png"
+                        HeightRequest="40"
+                        WidthRequest="40"
+                        Aspect="AspectFit" />
+
+                    <Entry
+                        Grid.Column="1"
+                        x:Name="Entry_password"
+                        Placeholder="Create your password!"
+                        PlaceholderColor="White"                        
+                        TextColor="Black"
+                        BackgroundColor="LightGray"
+                        IsPassword="True"
+                        VerticalOptions="Center"
+                        HorizontalOptions="Fill" />
+
+                </Grid>
+            </VerticalStackLayout>
+
+
+        </Frame>
+
+        <!-- Third Frame (Sign In button) -->
+        <Frame
+           Grid.Row="2"
+           BackgroundColor="White"
+           CornerRadius="16"
+           Padding="20"
+           HasShadow="True"
+           VerticalOptions="End"
+           HorizontalOptions="Fill">
+
+            <Button 
+                Text="Sign In"
+                FontSize="15"
+                FontAttributes="Bold"
+                TextColor="White"
+                BackgroundColor="SkyBlue"
+                HorizontalOptions="Center"
+                Clicked="SignInButton_Clicked"/>
+
+        </Frame>
+
+    </Grid>
+
+
+</ContentPage>
