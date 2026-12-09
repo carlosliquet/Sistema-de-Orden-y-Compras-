@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\CLIQUET\\Desktop\\Solutions Appi\\Solutions\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2343B7F-444F-4578-9FC3-F897456779B8}|Solutions.csproj|c:\\users\\cliquet\\desktop\\solutions appi\\solutions\\signinpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2343B7F-444F-4578-9FC3-F897456779B8}|Solutions.csproj|solutionrelative:signinpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2343B7F-444F-4578-9FC3-F897456779B8}|Solutions.csproj|c:\\users\\cliquet\\desktop\\solutions appi\\solutions\\signinpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{A2343B7F-444F-4578-9FC3-F897456779B8}|Solutions.csproj|solutionrelative:signinpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
@@ -13,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2343B7F-444F-4578-9FC3-F897456779B8}|Solutions.csproj|c:\\users\\cliquet\\desktop\\solutions appi\\solutions\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2343B7F-444F-4578-9FC3-F897456779B8}|Solutions.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2343B7F-444F-4578-9FC3-F897456779B8}|Solutions.csproj|c:\\users\\cliquet\\desktop\\solutions appi\\solutions\\signinpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2343B7F-444F-4578-9FC3-F897456779B8}|Solutions.csproj|solutionrelative:signinpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2343B7F-444F-4578-9FC3-F897456779B8}|Solutions.csproj|c:\\users\\cliquet\\desktop\\solutions appi\\solutions\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -38,17 +38,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "SignInPage.xaml",
               "DocumentMoniker": "C:\\Users\\CLIQUET\\Desktop\\Solutions Appi\\Solutions\\SignInPage.xaml",
               "RelativeDocumentMoniker": "SignInPage.xaml",
-              "ToolTip": "C:\\Users\\CLIQUET\\Desktop\\Solutions Appi\\Solutions\\SignInPage.xaml",
-              "RelativeToolTip": "SignInPage.xaml",
-              "ViewState": "AgIAAEIAAAAAAAAAAAAAAGEAAAA5AAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\CLIQUET\\Desktop\\Solutions Appi\\Solutions\\SignInPage.xaml*",
+              "RelativeToolTip": "SignInPage.xaml*",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAAAP0AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-03T23:19:09.611Z",
               "IsPinned": true,
@@ -56,20 +56,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "SignInPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\CLIQUET\\Desktop\\Solutions Appi\\Solutions\\SignInPage.xaml.cs",
               "RelativeDocumentMoniker": "SignInPage.xaml.cs",
-              "ToolTip": "C:\\Users\\CLIQUET\\Desktop\\Solutions Appi\\Solutions\\SignInPage.xaml.cs",
-              "RelativeToolTip": "SignInPage.xaml.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAYwC8AAAABAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\CLIQUET\\Desktop\\Solutions Appi\\Solutions\\SignInPage.xaml.cs*",
+              "RelativeToolTip": "SignInPage.xaml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T00:05:31.801Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "MainPage.xaml",
               "DocumentMoniker": "C:\\Users\\CLIQUET\\Desktop\\Solutions Appi\\Solutions\\MainPage.xaml",
               "RelativeDocumentMoniker": "MainPage.xaml",
@@ -83,7 +84,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "MainPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\CLIQUET\\Desktop\\Solutions Appi\\Solutions\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "MainPage.xaml.cs",

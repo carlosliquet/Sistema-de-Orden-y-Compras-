@@ -1,0 +1,278 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Solutions.HomePage"
+    Title="Dashboard"
+    BackgroundColor="#F4F6FA">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <!-- Welcome Header -->
+
+            <VerticalStackLayout Spacing="5">
+
+                <Label
+                    Text="Welcome back!"
+                    FontSize="27"
+                    FontAttributes="Bold"
+                    TextColor="#172B4D"/>
+
+                <Label
+                    Text="Here's your inventory overview."
+                    FontSize="14"
+                    TextColor="#7B8494"/>
+
+            </VerticalStackLayout>
+
+
+            <!-- Dashboard Cards -->
+
+            <Grid
+                ColumnDefinitions="*,*"
+                RowDefinitions="Auto,Auto"
+                ColumnSpacing="12"
+                RowSpacing="12">
+
+                <!-- Products -->
+
+                <Border
+                    Grid.Row="0"
+                    Grid.Column="0"
+                    BackgroundColor="White"
+                    StrokeThickness="0"
+                    Padding="15">
+
+                    <VerticalStackLayout Spacing="10">
+
+                        <Label
+                            Text="PRODUCTS"
+                            FontSize="12"
+                            TextColor="#7B8494"/>
+
+                        <Label
+                            Text="125"
+                            FontSize="28"
+                            FontAttributes="Bold"
+                            TextColor="#172B4D"/>
+
+                        <Label
+                            Text="Registered products"
+                            FontSize="11"
+                            TextColor="#7B8494"/>
+
+                    </VerticalStackLayout>
+
+                </Border>
+
+
+                <!-- Transactions -->
+
+                <Border
+                    Grid.Row="0"
+                    Grid.Column="1"
+                    BackgroundColor="White"
+                    StrokeThickness="0"
+                    Padding="15">
+
+                    <VerticalStackLayout Spacing="10">
+
+                        <Label
+                            Text="TRANSACTIONS"
+                            FontSize="12"
+                            TextColor="#7B8494"/>
+
+                        <Label
+                            Text="48"
+                            FontSize="28"
+                            FontAttributes="Bold"
+                            TextColor="#172B4D"/>
+
+                        <Label
+                            Text="Completed sales"
+                            FontSize="11"
+                            TextColor="#7B8494"/>
+
+                    </VerticalStackLayout>
+
+                </Border>
+
+
+                <!-- Revenue -->
+
+                <Border
+                    Grid.Row="1"
+                    Grid.Column="0"
+                    BackgroundColor="White"
+                    StrokeThickness="0"
+                    Padding="15">
+
+                    <VerticalStackLayout Spacing="10">
+
+                        <Label
+                            Text="TOTAL SALES"
+                            FontSize="12"
+                            TextColor="#7B8494"/>
+
+                        <Label
+                            Text="$2,450"
+                            FontSize="25"
+                            FontAttributes="Bold"
+                            TextColor="#218C59"/>
+
+                        <Label
+                            Text="Sample revenue"
+                            FontSize="11"
+                            TextColor="#7B8494"/>
+
+                    </VerticalStackLayout>
+
+                </Border>
+
+
+                <!-- Stock -->
+
+                <Border
+                    Grid.Row="1"
+                    Grid.Column="1"
+                    BackgroundColor="White"
+                    StrokeThickness="0"
+                    Padding="15">
+
+                    <VerticalStackLayout Spacing="10">
+
+                        <Label
+                            Text="LOW STOCK"
+                            FontSize="12"
+                            TextColor="#7B8494"/>
+
+                        <Label
+                            Text="08"
+                            FontSize="28"
+                            FontAttributes="Bold"
+                            TextColor="#D97706"/>
+
+                        <Label
+                            Text="Products to review"
+                            FontSize="11"
+                            TextColor="#7B8494"/>
+
+                    </VerticalStackLayout>
+
+                </Border>
+
+            </Grid>
+
+
+            <!-- Quick Actions -->
+
+            <Label
+                Text="Quick Actions"
+                FontSize="19"
+                FontAttributes="Bold"
+                TextColor="#172B4D"/>
+
+            <Grid
+                ColumnDefinitions="*,*"
+                ColumnSpacing="12">
+
+                <Button
+                    Grid.Column="0"
+                    Text="+ Add Product"
+                    BackgroundColor="#17365D"
+                    TextColor="White"
+                    CornerRadius="10"
+                    HeightRequest="50"/>
+
+                <Button
+                    Grid.Column="1"
+                    Text="New Sale"
+                    BackgroundColor="#218C59"
+                    TextColor="White"
+                    CornerRadius="10"
+                    HeightRequest="50"/>
+
+            </Grid>
+
+
+            <!-- Recent Transactions -->
+
+            <Label
+                Text="Recent Transactions"
+                FontSize="19"
+                FontAttributes="Bold"
+                TextColor="#172B4D"/>
+
+            <Border
+                BackgroundColor="White"
+                StrokeThickness="0"
+                Padding="15">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Grid ColumnDefinitions="*,Auto">
+
+                        <VerticalStackLayout Grid.Column="0">
+
+                            <Label
+                                Text="Wireless Mouse"
+                                FontAttributes="Bold"
+                                TextColor="#172B4D"/>
+
+                            <Label
+                                Text="December 08, 2026"
+                                FontSize="12"
+                                TextColor="#7B8494"/>
+
+                        </VerticalStackLayout>
+
+                        <Label
+                            Grid.Column="1"
+                            Text="$25.00"
+                            FontAttributes="Bold"
+                            TextColor="#218C59"
+                            VerticalOptions="Center"/>
+
+                    </Grid>
+
+                    <BoxView
+                        HeightRequest="1"
+                        Color="#E8ECF2"/>
+
+                    <Grid ColumnDefinitions="*,Auto">
+
+                        <VerticalStackLayout Grid.Column="0">
+
+                            <Label
+                                Text="Mechanical Keyboard"
+                                FontAttributes="Bold"
+                                TextColor="#172B4D"/>
+
+                            <Label
+                                Text="December 07, 2026"
+                                FontSize="12"
+                                TextColor="#7B8494"/>
+
+                        </VerticalStackLayout>
+
+                        <Label
+                            Grid.Column="1"
+                            Text="$75.00"
+                            FontAttributes="Bold"
+                            TextColor="#218C59"
+                            VerticalOptions="Center"/>
+
+                    </Grid>
+
+                </VerticalStackLayout>
+
+            </Border>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
