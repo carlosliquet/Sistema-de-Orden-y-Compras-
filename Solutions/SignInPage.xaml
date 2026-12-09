@@ -41,16 +41,20 @@
             HorizontalOptions="Fill"
             BorderColor="Gray">
 
-
-            <VerticalStackLayout
-                HorizontalOptions="Fill"
-                Spacing="10">
-
-
-                <!-- Name -->
+            <ScrollView
+                VerticalScrollBarVisibility="Always"
+                HorizontalScrollBarVisibility="Never">
 
 
-                <Grid
+                <VerticalStackLayout
+                   HorizontalOptions="Fill"
+                   Spacing="10">
+
+
+                 <!-- Name -->
+
+
+                  <Grid
                     ColumnDefinitions="40,*"
                     ColumnSpacing="10"
                     HorizontalOptions="Fill">
@@ -69,17 +73,39 @@
                         PlaceholderColor="White"                        
                         TextColor="Black"
                         BackgroundColor="LightGray"
-                        IsPassword="True"
                         VerticalOptions="Center"
                         HorizontalOptions="Fill" />
+                 </Grid>
+                    
+                    <!-- Phone# -->
 
+                    <Grid
+                       ColumnDefinitions="40,*"
+                       ColumnSpacing="10"
+                       HorizontalOptions="Fill">
 
-                </Grid>
+                        <Image
+                           Grid.Column="0"
+                           Source="phone_icon.jpg"
+                           HeightRequest="40"
+                           WidthRequest="40"
+                           Aspect="AspectFit" />
 
-                <!-- Username -->
+                        <Entry
+                            Grid.Column="1"
+                            x:Name="Entry_phone"
+                            Placeholder="Enter your phone!"
+                            PlaceholderColor="White"                        
+                            TextColor="Black"
+                            BackgroundColor="LightGray"
+                            VerticalOptions="Center"
+                            HorizontalOptions="Fill" />
+                    </Grid>
+
+                 <!-- Username -->
                 
 
-                <Grid
+                 <Grid
                     ColumnDefinitions="40,*"
                     ColumnSpacing="10"
                     HorizontalOptions="Fill">
@@ -95,17 +121,17 @@
                     <Entry
                         Grid.Column="1"
                         x:Name="Entry_username"
-                        Placeholder="Enter your username!"
+                        Placeholder="Create your username!"
                         PlaceholderColor="White"
                         TextColor="Black"
                         BackgroundColor="LightGray"
                         VerticalOptions="Center"
                         HorizontalOptions="Fill" />
 
-                </Grid>
+                 </Grid>
 
-                <!-- Password -->
-                <Grid
+                 <!-- Password -->
+                 <Grid
                     ColumnDefinitions="40,*"
                     ColumnSpacing="10"
                     HorizontalOptions="Fill">
@@ -120,17 +146,100 @@
                     <Entry
                         Grid.Column="1"
                         x:Name="Entry_password"
-                        Placeholder="Enter your password!"
+                        Placeholder="Create your password!"
                         PlaceholderColor="White"            
                         TextColor="Black"
                         BackgroundColor="LightGray"
-                        IsPassword="True"
                         VerticalOptions="Center"
                         HorizontalOptions="Fill" />
 
-                </Grid>
+                 </Grid>
+                
+                 <!-- E-mail -->
 
-                <Label
+                 <Grid
+                    ColumnDefinitions="40,*"
+                    ColumnSpacing="10"
+                    HorizontalOptions="Fill">
+
+                    <Image
+                        Grid.Column="0"
+                        Source="email_icon.png"
+                        HeightRequest="40"
+                        WidthRequest="40"
+                        Aspect="AspectFit" />
+
+                    <Entry
+                        Grid.Column="1"
+                        x:Name="Entry_email"
+                        Placeholder="Enter your e-mail!"
+                        PlaceholderColor="White"            
+                        TextColor="Black"
+                        BackgroundColor="LightGray"
+                        VerticalOptions="Center"
+                        HorizontalOptions="Fill" /> 
+
+                 </Grid>
+                
+                 <!-- Location -->
+
+                 <Grid
+                    ColumnDefinitions="40,*"
+                    ColumnSpacing="10"
+                    HorizontalOptions="Fill">
+
+                    <Image
+                        Grid.Column="0"
+                        Source="location_icon.jpg"
+                        HeightRequest="40"
+                        WidthRequest="40"
+                        Aspect="AspectFit" />
+
+                    <Entry
+                        Grid.Column="1"
+                        x:Name="Entry_address"
+                        Placeholder="Enter your address!"
+                        PlaceholderColor="White"            
+                        TextColor="Black"
+                        BackgroundColor="LightGray"
+                        VerticalOptions="Center"
+                        HorizontalOptions="Fill" />
+
+                 </Grid>
+
+                 <!-- Dropdown Menu -->
+
+                 <Grid
+                    ColumnDefinitions="40,*"
+                    ColumnSpacing="10"
+                    HorizontalOptions="Fill">
+
+                    <Image
+                         Grid.Column="0"
+                         Source="rol_icon.png"
+                         HeightRequest="40"
+                         WidthRequest="40"
+                         Aspect="AspectFit" />
+
+                    <Picker
+                         Grid.Column="1"
+                         x:Name="RolePicker"
+                         Title="Select your role"
+                         HorizontalOptions="Fill"
+                         VerticalOptions="Center"
+                         FontSize="14">  
+
+                        <Picker.Items>
+                            <x:String>Administrator</x:String>
+                            <x:String>Supervisor</x:String>
+                            <x:String>Employee</x:String>
+                            <x:String>Guest</x:String>
+                        </Picker.Items>
+
+                    </Picker>
+                 </Grid>
+
+                 <Label
                     x:Name="Error_Message"
                     Text=""
                     TextColor="Red"
@@ -139,7 +248,10 @@
                     HorizontalTextAlignment="Center"
                     IsVisible="False"/>
 
-            </VerticalStackLayout>
+            
+                </VerticalStackLayout>
+
+            </ScrollView>
 
 
         </Frame>

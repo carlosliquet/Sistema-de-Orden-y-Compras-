@@ -52,34 +52,6 @@
                 HorizontalOptions="Fill"
                 Spacing="10">
 
-                <!-- Name -->
-
-
-                <Grid
-                    ColumnDefinitions="40,*"
-                    ColumnSpacing="10"
-                    HorizontalOptions="Fill">
-
-                    <Image
-                        Grid.Column="0"
-                        Source="username_icon.jpg"
-                        HeightRequest="40"
-                        WidthRequest="40"
-                        Aspect="AspectFit" />
-
-                    <Entry
-                        Grid.Column="1"
-                        x:Name="Entry_name"
-                        Placeholder="Enter your name!"
-                        PlaceholderColor="White"                        
-                        TextColor="Black"
-                        BackgroundColor="LightGray"
-                        IsPassword="True"
-                        VerticalOptions="Center"
-                        HorizontalOptions="Fill" /> 
-
-                </Grid>
-
                 <!-- Username -->
                 <Grid
                     ColumnDefinitions="40,*"
@@ -96,7 +68,7 @@
                     <Entry
                         Grid.Column="1"
                         x:Name="Entry_username"
-                        Placeholder="Create your username!"
+                        Placeholder="Enter your username!"
                         PlaceholderColor="White"
                         TextColor="Black"
                         BackgroundColor="LightGray"
@@ -121,7 +93,7 @@
                     <Entry
                         Grid.Column="1"
                         x:Name="Entry_password"
-                        Placeholder="Create your password!"
+                        Placeholder="Enter your password!"
                         PlaceholderColor="White"                        
                         TextColor="Black"
                         BackgroundColor="LightGray"

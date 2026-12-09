@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Solutions Appi\\Solutions\\Solutions.csproj": {}
+    "C:\\Users\\CLIQUET\\Desktop\\Solutions Appi\\Solutions\\Solutions.csproj": {}
   },
   "projects": {
-    "C:\\Solutions Appi\\Solutions\\Solutions.csproj": {
+    "C:\\Users\\CLIQUET\\Desktop\\Solutions Appi\\Solutions\\Solutions.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Solutions Appi\\Solutions\\Solutions.csproj",
+        "projectUniqueName": "C:\\Users\\CLIQUET\\Desktop\\Solutions Appi\\Solutions\\Solutions.csproj",
         "projectName": "Solutions",
-        "projectPath": "C:\\Solutions Appi\\Solutions\\Solutions.csproj",
+        "projectPath": "C:\\Users\\CLIQUET\\Desktop\\Solutions Appi\\Solutions\\Solutions.csproj",
         "packagesPath": "C:\\Users\\CLIQUET\\.nuget\\packages\\",
-        "outputPath": "C:\\Solutions Appi\\Solutions\\obj\\",
+        "outputPath": "C:\\Users\\CLIQUET\\Desktop\\Solutions Appi\\Solutions\\obj\\",
         "projectStyle": "PackageReference",
         "crossTargeting": true,
         "fallbackFolders": [
